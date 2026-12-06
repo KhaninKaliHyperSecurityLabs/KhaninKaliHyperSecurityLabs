@@ -54,10 +54,10 @@ Developing independent security tools and technical projects through **HyperSecu
 
 <div align="center">
 
-[![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATTACK-005571?style=for-the-badge)](https://attack.mitre.org/)
+[![OWASP](https://img.shields.io/badge/OWASP-E8A0BF?style=for-the-badge&logo=owasp&logoColor=172B27)](https://owasp.org/)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATTACK-315C8C?style=for-the-badge&logoColor=white)](https://attack.mitre.org/)
 [![Rust Documentation](https://img.shields.io/badge/RUST_DOCS-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://doc.rust-lang.org/)
-[![C++ Reference](https://img.shields.io/badge/C++_REFERENCE-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.cppreference.com/)
+[![C++ Reference](https://img.shields.io/badge/C++_REFERENCE-1F5AA6?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.cppreference.com/)
 
 </div>
 
