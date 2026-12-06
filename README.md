@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![HSOL](https://img.shields.io/badge/HSOL-E8A0BF?style=for-the-badge&labelColor=E8A0BF&color=E8A0BF)](https://github.com/KhaninKaliHyperSecurityLabs)
 
-**OFFENSIVE SECURITY · RUST · C++ · LINUX**
+
 
 </div>
 
@@ -24,6 +24,8 @@ Offensive security research and security tool engineering, with interests in rec
 Developing independent tools and technical projects under **HyperSecurity Offensive Labs (HSOL)**.
 
 ### ◈ TECHNOLOGY STACK
+
+**OFFENSIVE SECURITY · RUST · C++ · LINUX**
 
 <div align="center">
 
