@@ -63,14 +63,6 @@ Developing independent security tools and technical projects through **HyperSecu
 
 ---
 
-<div align="center">
-
-### ◈ LANGUAGE DISTRIBUTION
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KhaninKaliHyperSecurityLabs&layout=pie&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=420&theme=transparent&hide_border=true&title_color=E8A0BF&text_color=01796F)](https://github.com/KhaninKaliHyperSecurityLabs?tab=repositories)
-
-<sub>Public repository language statistics</sub>
-
 ### HYPERSECURITY OFFENSIVE LABS
 
 **RESEARCH · ENGINEERING · DISCIPLINE**
