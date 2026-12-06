@@ -8,7 +8,6 @@
 [![Reconnaissance](https://img.shields.io/badge/RECONNAISSANCE-01796F?style=for-the-badge&logo=target&logoColor=white)](https://attack.mitre.org/tactics/TA0043/)
 [![Security Engineering](https://img.shields.io/badge/SECURITY_ENGINEERING-B7D94B?style=for-the-badge&logo=probot&logoColor=172B27)](https://www.rust-lang.org/)
 [![Red Team Research](https://img.shields.io/badge/RED_TEAM_RESEARCH-01796F?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
-
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![HSOL](https://img.shields.io/badge/HSOL-E8A0BF?style=for-the-badge&labelColor=E8A0BF&color=E8A0BF)](https://github.com/KhaninKaliHyperSecurityLabs)
 
