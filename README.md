@@ -7,6 +7,10 @@
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![HSOL](https://img.shields.io/badge/HSOL-E8A0BF?style=for-the-badge&labelColor=E8A0BF&color=E8A0BF)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![Stars](https://img.shields.io/github/stars/KhaninKaliHyperSecurityLabs/KhaninKaliHyperSecurityLabs?style=for-the-badge&label=PROFILE%20STARS&labelColor=01796F&color=01796F)](https://github.com/KhaninKaliHyperSecurityLabs/KhaninKaliHyperSecurityLabs)
+[![Offensive Security](https://img.shields.io/badge/OFFENSIVE_SECURITY-E8A0BF?style=for-the-badge&labelColor=E8A0BF&color=E8A0BF)](https://owasp.org/)
+[![Reconnaissance](https://img.shields.io/badge/RECONNAISSANCE-01796F?style=for-the-badge&labelColor=01796F&color=01796F)](https://attack.mitre.org/tactics/TA0043/)
+[![Security Engineering](https://img.shields.io/badge/SECURITY_ENGINEERING-B7D94B?style=for-the-badge&labelColor=B7D94B&color=B7D94B)](https://www.rust-lang.org/)
+[![Linux Research](https://img.shields.io/badge/LINUX_RESEARCH-01796F?style=for-the-badge&labelColor=01796F&color=01796F)](https://www.kernel.org/)
 
 **RECONNAISSANCE · SECURITY ENGINEERING · LINUX · RUST**
 
@@ -19,13 +23,6 @@
 Offensive security research and security tool development with an interest in Rust engineering, reconnaissance, attack surface analysis, Linux environments, and red team research.
 
 Building independent projects and experiments under **HyperSecurity Offensive Labs (HSOL)**.
-
-### ◈ CORE INTERESTS
-
-[![Offensive Security](https://img.shields.io/badge/OFFENSIVE_SECURITY-E8A0BF?style=for-the-badge&labelColor=E8A0BF&color=E8A0BF)](https://owasp.org/)
-[![Reconnaissance](https://img.shields.io/badge/RECONNAISSANCE-01796F?style=for-the-badge&labelColor=01796F&color=01796F)](https://attack.mitre.org/tactics/TA0043/)
-[![Security Engineering](https://img.shields.io/badge/SECURITY_ENGINEERING-B7D94B?style=for-the-badge&labelColor=B7D94B&color=B7D94B)](https://www.rust-lang.org/)
-[![Linux Research](https://img.shields.io/badge/LINUX_RESEARCH-01796F?style=for-the-badge&labelColor=01796F&color=01796F)](https://www.kernel.org/)
 
 ### ◈ TECHNOLOGY STACK
 
