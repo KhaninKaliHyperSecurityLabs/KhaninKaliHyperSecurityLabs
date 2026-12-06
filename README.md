@@ -8,17 +8,11 @@
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![HSOL](https://img.shields.io/badge/HSOL-01796F?style=for-the-badge)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![OWASP](https://img.shields.io/badge/SECURITY_RESEARCH-E8A0BF?style=for-the-badge&logo=owasp&logoColor=172B27)](https://owasp.org/)
-
-### ◈ CORE INTERESTS
-
-<div align="center">
-
 [![Offensive Security](https://img.shields.io/badge/OFFENSIVE_SECURITY-E8A0BF?style=for-the-badge&labelColor=172B27)](https://owasp.org/)
 [![Reconnaissance](https://img.shields.io/badge/RECONNAISSANCE-01796F?style=for-the-badge&labelColor=172B27)](https://attack.mitre.org/tactics/TA0043/)
 [![Security Engineering](https://img.shields.io/badge/SECURITY_ENGINEERING-B7D94B?style=for-the-badge&labelColor=172B27)](https://www.rust-lang.org/)
 [![Red Team Research](https://img.shields.io/badge/RED_TEAM_RESEARCH-01796F?style=for-the-badge&labelColor=172B27)](https://www.kali.org/)
 
-</div>
 </div>
 
 ---
