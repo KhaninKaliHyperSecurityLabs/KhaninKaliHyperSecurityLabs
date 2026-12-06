@@ -34,11 +34,11 @@ Developing independent security tools and technical projects through **HyperSecu
 <div align="center">
 
 [![Rust](https://img.shields.io/badge/RUST-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org/)
-[![Kali Linux](https://img.shields.io/badge/KALI_LINUX-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
-[![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![XFCE](https://img.shields.io/badge/XFCE-2284F2?style=for-the-badge&logo=xfce&logoColor=white)](https://www.xfce.org/)
+[![C++](https://img.shields.io/badge/C%2B%2B-1F5AA6?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Linux](https://img.shields.io/badge/LINUX-F4C542?style=for-the-badge&logo=linux&logoColor=172B27)](https://www.kernel.org/)
+[![Kali Linux](https://img.shields.io/badge/KALI_LINUX-315C8C?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
+[![Git](https://img.shields.io/badge/GIT-E87532?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![XFCE](https://img.shields.io/badge/XFCE-2878A8?style=for-the-badge&logo=xfce&logoColor=white)](https://www.xfce.org/)
 
 </div>
 
