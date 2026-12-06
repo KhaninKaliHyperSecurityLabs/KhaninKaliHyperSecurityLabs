@@ -1,39 +1,35 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/✦_HYPERSECURITY_OFFENSIVE_LABS_✦-172B27?style=for-the-badge&labelColor=172B27" />
-
 # KHANINKALI
-### ⚔ OFFENSIVE SECURITY · RUST ENGINEERING · RESEARCH
-
-<img src="https://img.shields.io/badge/SAKURA-E8A0BF?style=flat-square" /> <img src="https://img.shields.io/badge/PINE_GREEN-01796F?style=flat-square" /> <img src="https://img.shields.io/badge/LIME-B7D94B?style=flat-square" />
+### OFFENSIVE SECURITY RESEARCH · RUST DEVELOPMENT · C++
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
-[![HSOL](https://img.shields.io/badge/HSOL-01796F?style=for-the-badge&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
-[![Research](https://img.shields.io/badge/SECURITY_RESEARCH-E8A0BF?style=for-the-badge&logo=hackthebox&logoColor=172B27)](https://owasp.org/)
+[![HSOL](https://img.shields.io/badge/HSOL-01796F?style=for-the-badge)](https://github.com/KhaninKaliHyperSecurityLabs)
+[![OWASP](https://img.shields.io/badge/SECURITY_RESEARCH-E8A0BF?style=for-the-badge&logo=owasp&logoColor=172B27)](https://owasp.org/)
 
 </div>
 
 ---
 
-### ⛩ CORE INTERESTS
+### ◈ CORE INTERESTS
 
 <div align="center">
 
-[![Offensive Security](https://img.shields.io/badge/01_OFFENSIVE_SECURITY-E8A0BF?style=for-the-badge&labelColor=172B27)](https://owasp.org/)
-[![Reconnaissance](https://img.shields.io/badge/02_RECONNAISSANCE-01796F?style=for-the-badge&labelColor=172B27)](https://attack.mitre.org/tactics/TA0043/)
-[![Security Engineering](https://img.shields.io/badge/03_SECURITY_ENGINEERING-B7D94B?style=for-the-badge&labelColor=172B27)](https://www.rust-lang.org/)
-[![Red Team Research](https://img.shields.io/badge/04_RED_TEAM_RESEARCH-E8A0BF?style=for-the-badge&labelColor=172B27)](https://www.kali.org/)
+[![Offensive Security](https://img.shields.io/badge/OFFENSIVE_SECURITY-E8A0BF?style=for-the-badge&labelColor=172B27)](https://owasp.org/)
+[![Reconnaissance](https://img.shields.io/badge/RECONNAISSANCE-01796F?style=for-the-badge&labelColor=172B27)](https://attack.mitre.org/tactics/TA0043/)
+[![Security Engineering](https://img.shields.io/badge/SECURITY_ENGINEERING-B7D94B?style=for-the-badge&labelColor=172B27)](https://www.rust-lang.org/)
+[![Red Team Research](https://img.shields.io/badge/RED_TEAM_RESEARCH-01796F?style=for-the-badge&labelColor=172B27)](https://www.kali.org/)
 
 </div>
 
 ### ◈ ABOUT
 
-Offensive security research, security tool engineering, reconnaissance, attack surface analysis, and Linux development.
+Interested in offensive security research, Rust and C++ development, security tool engineering, reconnaissance, attack surface analysis, and Linux environments.
 
-Building independent security projects and technical experiments under **HyperSecurity Offensive Labs (HSOL)**.
+Developing independent security tools and technical projects through **HyperSecurity Offensive Labs (HSOL)**.
 
-### ◈ TECHNOLOGY ARSENAL
+### ◈ TECHNOLOGIES
 
 <div align="center">
 
@@ -46,30 +42,21 @@ Building independent security projects and technical experiments under **HyperSe
 
 </div>
 
-### ◈ PROJECT ARCHIVE
+### ◈ PROJECTS
 
-| PROJECT | DESCRIPTION | RELEASE |
+| PROJECT | DESCRIPTION | VERSION |
 |:--|:--|:--:|
-| [OXIDE ↗](https://oxide-webscannerhsol.rf.gd/) | Open eXtensible Intelligence & Detection Engine | `9.0.0` |
-| TrinityC2 Community | Security research CLI and interactive TUI | `4.67.3` |
-| CYTHERA TERMINEX | Rust terminal environment for XFCE | `WIP` |
+| [OXIDE](https://oxide-webscannerhsol.rf.gd/) | Open eXtensible Intelligence & Detection Engine | `9.0.0` |
+| TrinityC2 Community | Security research CLI and TUI development | `4.67.3` |
+| CYTHERA TERMINEX | Custom Rust terminal for XFCE | `WIP` |
 
-<div align="center">
-
-[![OXIDE](https://img.shields.io/badge/OXIDE-01796F?style=for-the-badge&logo=rust&logoColor=white)](https://oxide-webscannerhsol.rf.gd/)
-[![VERSION](https://img.shields.io/badge/BUILD-9.0.0-E8A0BF?style=for-the-badge&labelColor=172B27)](https://oxide-webscannerhsol.rf.gd/)
-
-`RECON :: EXPLOIT :: POST-EXPLOIT`
-
-</div>
-
-### ◈ SECURITY KNOWLEDGE
+### ◈ SECURITY REFERENCES
 
 <div align="center">
 
 [![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATTACK-005571?style=for-the-badge)](https://attack.mitre.org/)
-[![Rust Docs](https://img.shields.io/badge/RUST_DOCS-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://doc.rust-lang.org/)
+[![Rust Documentation](https://img.shields.io/badge/RUST_DOCS-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://doc.rust-lang.org/)
 [![C++ Reference](https://img.shields.io/badge/C++_REFERENCE-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.cppreference.com/)
 
 </div>
@@ -80,15 +67,11 @@ Building independent security projects and technical experiments under **HyperSe
 
 ### ◈ LANGUAGE DISTRIBUTION
 
-[![Language Distribution](https://github-readme-stats.vercel.app/api/top-langs/?username=KhaninKaliHyperSecurityLabs&layout=pie&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=420&theme=transparent&hide_border=true&title_color=E8A0BF&text_color=01796F)](https://github.com/KhaninKaliHyperSecurityLabs?tab=repositories)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KhaninKaliHyperSecurityLabs&layout=pie&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=420&theme=transparent&hide_border=true&title_color=E8A0BF&text_color=01796F)](https://github.com/KhaninKaliHyperSecurityLabs?tab=repositories)
 
-<sub>PUBLIC REPOSITORY LANGUAGE STATISTICS</sub>
+<sub>Public repository language statistics</sub>
 
-<br/>
-
-<img src="https://img.shields.io/badge/✿_SAKURA-E8A0BF?style=for-the-badge&labelColor=172B27" /> <img src="https://img.shields.io/badge/✧_PINE_GREEN-01796F?style=for-the-badge&labelColor=172B27" /> <img src="https://img.shields.io/badge/✦_LIME-B7D94B?style=for-the-badge&labelColor=172B27" />
-
-# HYPERSECURITY OFFENSIVE LABS
+### HYPERSECURITY OFFENSIVE LABS
 
 **RESEARCH · ENGINEERING · DISCIPLINE**
 
