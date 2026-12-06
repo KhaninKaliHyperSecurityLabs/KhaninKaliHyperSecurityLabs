@@ -65,10 +65,13 @@ Developing independent tools and technical projects under **HyperSecurity Offens
 
 ### HYPERSECURITY OFFENSIVE LABS
 
-[![Sakura](https://img.shields.io/badge/SAKURA-E8A0BF?style=for-the-badge&labelColor=E8A0BF&color=E8A0BF)](https://github.com/KhaninKaliHyperSecurityLabs)
-[![Lime](https://img.shields.io/badge/LIME-B7D94B?style=for-the-badge&labelColor=B7D94B&color=B7D94B)](https://github.com/KhaninKaliHyperSecurityLabs)
-[![Pine Green](https://img.shields.io/badge/PINE_GREEN-01796F?style=for-the-badge&labelColor=01796F&color=01796F)](https://github.com/KhaninKaliHyperSecurityLabs)
+### ◈ LANGUAGE DISTRIBUTION
 
+[![Language Distribution](https://github-readme-stats.vercel.app/api/top-langs/?username=KhaninKaliHyperSecurityLabs&layout=pie&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=420&theme=transparent&hide_border=true&title_color=01796F&text_color=E8A0BF)](https://github.com/KhaninKaliHyperSecurityLabs?tab=repositories)
+
+</div>
+
+---
 *Everything is an attack surface.*
 
 </div>
