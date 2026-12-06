@@ -3,14 +3,11 @@
 
 # KHANINKALI
 ### OFFENSIVE SECURITY RESEARCH · RUST DEVELOPMENT · C++
+> Hi, Everyone i am khaninkali why `kali` because the title means change time and destruction Given by Ancient CybrMediaval. I like to make offensive security tools using rust that is our motive for memory safety and strong trust between the public Communities. I handled my own group That is hypersecurityoffensivelabs that is my own group. so "BYE" "BYE" 
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![HSOL](https://img.shields.io/badge/HSOL-01796F?style=for-the-badge)](https://github.com/KhaninKaliHyperSecurityLabs)
 [![OWASP](https://img.shields.io/badge/SECURITY_RESEARCH-E8A0BF?style=for-the-badge&logo=owasp&logoColor=172B27)](https://owasp.org/)
-
-</div>
-
----
 
 ### ◈ CORE INTERESTS
 
@@ -22,6 +19,9 @@
 [![Red Team Research](https://img.shields.io/badge/RED_TEAM_RESEARCH-01796F?style=for-the-badge&labelColor=172B27)](https://www.kali.org/)
 
 </div>
+</div>
+
+---
 
 ### ◈ ABOUT
 
